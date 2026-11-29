@@ -4,7 +4,10 @@ Study English writing, words and sentences using a language pack inside Cognis S
 
 ## What You Can Do
 
-Browse English study layers, inspect related entries, practise with starter decks and listen to available pronunciation recordings.
+- Browse the alphabet, letter combinations, meanings, vocabulary, particles and sentences.
+- Follow related cards to understand how words and sentences are built.
+- Practise drawing where writing patterns are available and listen to matching recordings.
+- Study starter decks such as English Alphabet and First English Words, or look up an exact word with the dictionary.
 
 ## Before You Start
 

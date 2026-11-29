@@ -8,13 +8,15 @@ Ein Administrator muss das Sprachpaket aktivieren. Melden Sie sich an und wähle
 
 ## Beispiele
 
-Wählen Sie Englisch in Study, öffnen Sie Explore und eine Schicht. Öffnen Sie einen Eintrag für Aussprache, Bedeutung und Beziehungen; verwenden Sie Flashcards für Deckübungen.
+1. In den Study-Einstellungen Englisch einschreiben und anschließend in der Sprachauswahl wählen. Das Öffnen einer Sprach-URL allein ist keine Einschreibung.
+2. Erkunden öffnen und Alphabet oder Buchstabenkombinationen für Schrift sowie Wortschatz und Sätze für zusammenhängende Sprache wählen. Eine Karte öffnen, um Bedeutung, vollständige Lesungen und verknüpfte Einträge zu prüfen.
+3. Bei vorhandener Aufnahme die Aussprache abspielen. Mit Zeichnen angebotene Strichfolgen üben; eine fehlende Aufnahme wird nicht durch eine unpassende Aussprache ersetzt.
+4. Ein exaktes Wort über Free Dictionary in der Study-Navigation suchen. Das Ergebnis vor der Übernahme in den Wortschatzeditor prüfen; die Wörterbuchsuche übersetzt keine ganzen Sätze.
+5. Flashcards öffnen und Englisches Alphabet oder Erste englische Wörter wählen. Cognis verwaltet Übungssitzungen, Favoriten und Freigaben.
 
-Suchen Sie ein englisches Wort in der Study-Navigation oder im Wortschatzeditor. Cognis verbindet Lesungen und Bedeutungen gleicher Zusammensetzung. Die API sucht exakte Wörter, liefert aber keine unscharfen Volltextvorschläge oder Satzübersetzungen.
+Nach Abschluss lässt sich der Sprachführer über ? wiederholen. Er kann Details, Zeichnen und eine Erstellung öffnen; neue Karten erfordern weiterhin bewusste Prüfung und Übernahme.
 
-- Erkunden Sie `/study/en/alphabet`, `/study/en/letter-combinations`, `/study/en/vocabulary` und `/study/en/sentences`.
-- Suchen Sie mit dem freien Wörterbuch in der Study-Navigation. Ausgewählte Wortschatztreffer füllen den Karteneditor des Hosts.
-- Unter `/study/flashcards` stehen Englisches Alphabet, Erste englische Wörter, Englische Verben im Alltag und Erste englische Sätze bereit. Cognis übernimmt Lernen, Favoriten und Freigaben.
+Administratoren können in den Einstellungen dieses Sprachmoduls eine optionale Stimmen-ID speichern. Sie wirkt nur mit konfiguriertem ElevenLabs-Dienst; gebündelte Aufnahmen behalten ihre Originalstimmen. Leeren verwendet wieder die Standardstimme des Syntheseanbieters.
 
 ## Erwartete Ergebnisse
 

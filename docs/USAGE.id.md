@@ -8,19 +8,15 @@ Administrator harus mengaktifkan paket bahasa. Masuk dan daftarkan bahasa Inggri
 
 ## Contoh
 
-Pilih bahasa Inggris di Study, buka Explore, lalu pilih lapisan. Buka entri untuk melihat bacaan, makna, dan konten terkait; gunakan Flashcards untuk berlatih dek.
+1. Daftar bahasa Inggris melalui pengaturan Study, lalu pilih bahasanya. Membuka URL bahasa saja tidak mendaftarkan Anda.
+2. Buka Jelajah dan pilih Alfabet atau Kombinasi Huruf untuk tulisan, atau Kosakata dan Kalimat untuk bahasa dalam konteks. Buka kartu untuk memeriksa makna, bacaan lengkap, dan entri terkait.
+3. Putar pelafalan jika rekamannya tersedia. Buka Gambar bila ditawarkan untuk berlatih guratan; rekaman yang hilang tidak diganti dengan pelafalan yang tidak terkait.
+4. Cari kata persis melalui Free Dictionary di navigasi Study. Tinjau hasil sebelum memakainya di penyusun kosakata; kamus tidak menerjemahkan seluruh kalimat.
+5. Buka Flashcards dan pilih Alfabet Inggris atau Kata Inggris Pertama untuk berlatih. Cognis mengelola sesi, favorit, dan berbagi.
 
-Cari kata Inggris di navigasi Study atau penyusun kosakata. Cognis menggabungkan pelafalan dan makna dengan komposisi sama. API mencari kata persis, bukan saran teks lengkap kabur atau terjemahan kalimat.
+Gunakan ? untuk mengulang panduan bahasa setelah selesai. Panduan dapat membuka detail, gambar, dan cabang pembuatan, tetapi kartu baru tetap memerlukan tindakan dan peninjauan Anda.
 
-- Jelajahi `/study/en/alphabet`, `/study/en/letter-combinations`, `/study/en/vocabulary` dan `/study/en/sentences`.
-- Cari dengan Kamus Gratis di navigasi Study. Hasil kosakata terpilih mengisi penyusun kartu milik host.
-- Buka dek Alfabet Inggris, Kata Inggris Pertama, Verba Inggris Sehari-hari dan Kalimat Inggris Pertama di `/study/flashcards`. Cognis mengelola belajar, favorit dan berbagi.
-
-### Penggunaan
-
-Ikuti bahasa melalui pengaturan Study. Kunjungi Explore untuk panduan pertama atau pilih panduan bahasa dari ? di ringkasan. Pilihan sadar tersebut membuka konten bahasa. Memulai dari Explore mempertahankan lapisan aktif. Panduan yang selesai hanya diulang melalui ?.
-
-Buka kartu yang disorot untuk melihat detail dan pilih Gambar jika tersedia. Berikutnya melewati cabang yang belum dibuka. Cabang pembuatan membuka pemilih jenis dan editor, serta dapat berpindah ke lapisan yang mendukung kartu baru. Kartu tidak dikirim otomatis. Kembali, Mulai Ulang, dan selesai menutup tampilan dengan konfirmasi pembuangan perubahan biasa.
+Administrator dapat menyimpan ID suara opsional di pengaturan modul bahasa ini. Pilihan tersebut hanya berlaku bila layanan ElevenLabs terpisah terkonfigurasi; rekaman bawaan mempertahankan suara aslinya. Mengosongkan pilihan memakai suara bawaan penyedia sintesis.
 
 ## Hasil yang Diharapkan
 

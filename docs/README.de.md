@@ -4,7 +4,10 @@ Lernen Sie englische Schrift, Wörter und Sätze mit einem Sprachpaket in Cognis
 
 ## Möglichkeiten
 
-Durchsuchen Sie englische Lernschichten, prüfen Sie verwandte Einträge, üben Sie mit Startdecks und hören Sie verfügbare Ausspracheaufnahmen.
+- Alphabet, Buchstabenkombinationen, Bedeutungen, Wortschatz, Partikeln und Sätze erkunden.
+- Verknüpften Karten folgen, um den Aufbau von Wörtern und Sätzen zu verstehen.
+- Verfügbare Schreibmuster üben und passende Aufnahmen anhören.
+- Mit Einstiegsdecks wie Englisches Alphabet und Erste englische Wörter lernen oder ein exaktes Wort im Wörterbuch suchen.
 
 ## Vor dem Start
 

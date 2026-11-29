@@ -8,19 +8,15 @@ An administrator must enable the language pack. Sign in and enroll in English th
 
 ## Examples
 
-Select English in Study, open Explore and choose a layer. Open an entry to inspect its readings, meaning and related content; use Flashcards for deck practice.
+1. In Study settings, enroll in English, then select it in the Study language selector. Opening a language URL alone does not enroll you.
+2. Open Explore and choose Alphabet or Letter Combinations to study writing, or Vocabulary and Sentences for connected language. Select a card to inspect its meaning, complete readings and related entries.
+3. Use the pronunciation control when a recording is available. Open Draw when offered to practise strokes; a missing recording is not replaced by an unrelated pronunciation.
+4. Search an exact word with Free Dictionary in the Study navigation. Inspect the result before using it in a vocabulary composer; dictionary lookup does not translate whole sentences.
+5. Open Flashcards and choose English Alphabet or First English Words to start practice. Cognis manages study sessions, favourites and sharing.
 
-Search an English word in the Study navigation, or use a vocabulary composer lookup. Same-composition readings and meanings are combined by Cognis. The API performs exact word lookup, not fuzzy/full-text suggestions or whole-sentence translation.
+Use ? to replay the language guide after completion. The guide can open card details, drawing and a creation branch, but creating a card remains an explicit action requiring your review.
 
-- Explore `/study/en/alphabet`, `/study/en/letter-combinations`, `/study/en/vocabulary` and `/study/en/sentences`.
-- Search with Free Dictionary in the Study navigation; selected vocabulary results populate the host composer.
-- Browse the English Alphabet, First English Words, Everyday English Verbs and First English Sentences decks under `/study/flashcards`. Cognis manages deck study, favourites and sharing.
-
-### Use The Guide
-
-Enroll in the language through Study settings. Visit its Explore page for the first-time guide, or choose the language guide from ? on the Study overview. That deliberate choice opens the language contents. Starting from Explore preserves the current layer. Completed guides only replay through ?.
-
-Open the highlighted card to inspect its details, and choose Draw when available to try writing and its tools. Next skips branches you leave unopened. The creation branch opens the card-type chooser and editor; it may switch to a layer where cards can be created. No card is submitted automatically. Back, Restart and completion close tutorial surfaces while retaining normal discard confirmation.
+Administrators can optionally save a voice ID in this language module's Settings. It selects a voice only when the separate ElevenLabs service is configured; bundled recordings keep their original voices. Clearing the override returns to the synthesis provider's default.
 
 ## Expected Results
 

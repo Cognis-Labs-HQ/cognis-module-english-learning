@@ -4,7 +4,10 @@ Pelajari tulisan, kata, dan kalimat bahasa Inggris melalui paket bahasa di Cogni
 
 ## Yang Dapat Anda Lakukan
 
-Jelajahi lapisan belajar bahasa Inggris, lihat entri terkait, berlatih dengan dek awal, dan dengarkan rekaman pelafalan yang tersedia.
+- Jelajahi alfabet, kombinasi huruf, makna, kosakata, partikel, dan kalimat.
+- Ikuti kartu terkait untuk memahami susunan kata dan kalimat.
+- Berlatih menggambar bila pola tulisan tersedia dan dengarkan rekaman yang sesuai.
+- Pelajari dek awal seperti Alfabet Inggris dan Kata Inggris Pertama, atau cari kata persis melalui kamus.
 
 ## Sebelum Memulai
 
