@@ -5,7 +5,7 @@ import { declarationSpacingIssues } from "./declaration-spacing.mjs";
 
 const ROOT = resolve(process.cwd());
 const ignoredDirectories = new Set([".git", "node_modules"]);
-const sourceExtensions = new Set([".js", ".mjs", ".css", ".html"]);
+const sourceExtensions = new Set([".js", ".mjs", ".css", ".html", ".xml"]);
 const violations = [];
 
 function walk(directory) {
@@ -32,7 +32,18 @@ function walk(directory) {
             violations.push(`${relative(ROOT, path)}: trailing whitespace`);
         if (source.includes("\t")) {
             violations.push(
-                `${relative(ROOT, path)}: contains tab indentation`,
+                `${relative(ROOT, path)}: contains literal tabs; use four-space indentation`,
+            );
+        }
+        if (
+            path.endsWith(".xml") &&
+            source.split("\n").some((line) => {
+                const indentation = line.match(/^ +/)?.[0].length ?? 0;
+                return indentation % 4 !== 0;
+            })
+        ) {
+            violations.push(
+                `${relative(ROOT, path)}: XML indentation must use multiples of four spaces`,
             );
         }
         if (source.split("\n").length > 1000) {
