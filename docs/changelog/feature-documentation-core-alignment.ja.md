@@ -35,3 +35,4 @@ Info、使用例、技術情報を、マニフェストで宣言する完全な�
 - [51c8df2](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/51c8df2722df4156cc68dfe3d00fb0214cebd099)
 - [55b6356](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/55b6356689dd689b1377473738b86fe472a564bc)
 - [8048957](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/80489571020c856d9caf6b74ebaac7e599e9b863)
+- [349a530](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/349a530307afb663405336e00f2d519643419f04)
