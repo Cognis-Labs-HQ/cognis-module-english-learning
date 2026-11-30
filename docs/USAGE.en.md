@@ -16,7 +16,7 @@ An administrator must enable the language pack. Sign in and enroll in English th
 
 Use ? to replay the language guide after completion. The guide can open card details, drawing and a creation branch, but creating a card remains an explicit action requiring your review.
 
-Administrators can optionally save a voice ID in this language module's Settings. It selects a voice only when the separate ElevenLabs service is configured; bundled recordings keep their original voices. Clearing the override returns to the synthesis provider's default.
+Administrators can optionally save a voice ID in this language module's Settings. It selects a voice only when the separate ElevenLabs service is configured; bundled recordings keep their original voices. Clear the override to use the voice specified by the English language pack for synthesized speech.
 
 ## Expected Results
 

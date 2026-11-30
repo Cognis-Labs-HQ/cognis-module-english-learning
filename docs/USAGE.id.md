@@ -16,7 +16,7 @@ Administrator harus mengaktifkan paket bahasa. Masuk dan daftarkan bahasa Inggri
 
 Gunakan ? untuk mengulang panduan bahasa setelah selesai. Panduan dapat membuka detail, gambar, dan cabang pembuatan, tetapi kartu baru tetap memerlukan tindakan dan peninjauan Anda.
 
-Administrator dapat menyimpan ID suara opsional di pengaturan modul bahasa ini. Pilihan tersebut hanya berlaku bila layanan ElevenLabs terpisah terkonfigurasi; rekaman bawaan mempertahankan suara aslinya. Mengosongkan pilihan memakai suara bawaan penyedia sintesis.
+Administrator dapat menyimpan ID suara opsional di pengaturan modul bahasa ini. Pilihan tersebut hanya berlaku bila layanan ElevenLabs terpisah terkonfigurasi; rekaman bawaan mempertahankan suara aslinya. Kosongkan ID suara agar sintesis kembali menggunakan suara yang ditetapkan oleh paket bahasa Inggris.
 
 ## Hasil yang Diharapkan
 

@@ -16,7 +16,7 @@ Ein Administrator muss das Sprachpaket aktivieren. Melden Sie sich an und wähle
 
 Nach Abschluss lässt sich der Sprachführer über ? wiederholen. Er kann Details, Zeichnen und eine Erstellung öffnen; neue Karten erfordern weiterhin bewusste Prüfung und Übernahme.
 
-Administratoren können in den Einstellungen dieses Sprachmoduls eine optionale Stimmen-ID speichern. Sie wirkt nur mit konfiguriertem ElevenLabs-Dienst; gebündelte Aufnahmen behalten ihre Originalstimmen. Leeren verwendet wieder die Standardstimme des Syntheseanbieters.
+Administratoren können in den Einstellungen dieses Sprachmoduls eine optionale Stimmen-ID speichern. Sie wirkt nur mit konfiguriertem ElevenLabs-Dienst; gebündelte Aufnahmen behalten ihre Originalstimmen. Entfernen Sie die benutzerdefinierte Stimmen-ID, damit die Sprachausgabe wieder die im englischen Sprachpaket festgelegte Stimme verwendet.
 
 ## Erwartete Ergebnisse
 
