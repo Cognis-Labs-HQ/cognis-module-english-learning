@@ -6,6 +6,11 @@
 
 Automated review flags new error and fatal log messages that contain hardcoded prose. Use stable event IDs and structured metadata for diagnostics.
 
+## Update diagnostic review
+
+The check resolves log messages and aliases within their lexical scope. Git or checkout history may be unavailable on some runners, so CI reports a skipped comparison and continues.
+
 ## Commits
 
 - [bd2b45b](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/bd2b45ba85ce281938a01d81bd31003705101ce0)
+- [6da4d93](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/6da4d9369264ac644116884b10103b5c2881b5ae)
