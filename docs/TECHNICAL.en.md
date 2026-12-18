@@ -8,7 +8,7 @@ The English pack contributes language content, dictionary enrichment, writing pa
 
 Administrator-only `GET`, `PUT` and `DELETE /api/v1/modules/study-language-en/config` execute the module’s read, save and clear flows. PUT accepts `voiceId` as a string: empty clears the override; nonempty values contain 1–128 letters, digits, underscores or hyphens. The request body is limited to 2048 bytes. The module declares no disabled API entrypoint.
 
-Bootstrap publishes `study-language-en:gamePack` through `system:contracts` for the optional Games catalog and global search. The prompts, answers and modes live in `data/games.json`.
+Bootstrap publishes `study-language-en:gamePack` through `system:contracts` for the optional Games catalog and global search. In `data/games.json`, select a transform family and rule with `source.set` and `source.rule`. Visible words must carry the family flag. The provider reads complete spellings from `forms` in `data/library/schema.json`. Suffix generation stays with Study. Only scene-specific riddles use inline pairs.
 
 ## Configuration
 

@@ -8,7 +8,7 @@
 
 管理者用の `GET`、`PUT`、`DELETE /api/v1/modules/study-language-en/config` は、モジュールの読み取り・保存・削除フローを実行します。PUT の `voiceId` は文字列で、空なら上書き設定を解除し、値があれば英数字・アンダースコア・ハイフンの1〜128文字とします。リクエスト本文は2048バイトまでです。無効状態用の API 入口は宣言していません。
 
-起動時に `system:contracts` を通じて `study-language-en:gamePack` を公開します。ゲームを有効にすると一覧と全体検索に表示されます。 問題、答え、形式は `data/games.json` にあります。
+起動時に `system:contracts` を通じて `study-language-en:gamePack` を公開します。ゲームを有効にすると一覧と全体検索に表示されます。`data/games.json` の `source.set` と `source.rule` で変形グループと規則を選びます。対象はグループのフラグが付いた表示対象の単語です。`data/library/schema.json` の `forms` から単語全体の表記を取得します。接尾辞による変形は Study が担当します。問題と答えを直接記載するのは港のなぞなぞだけです。
 
 ## 設定
 

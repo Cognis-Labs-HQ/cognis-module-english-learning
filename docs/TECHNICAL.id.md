@@ -8,7 +8,7 @@ Paket bahasa Inggris menyediakan konten bahasa, pengayaan kamus, pola tulisan, d
 
 Rute khusus administrator `GET`, `PUT`, dan `DELETE /api/v1/modules/study-language-en/config` menjalankan alur baca, simpan, dan hapus modul. PUT menerima string `voiceId`: kosong menghapus penggantian suara; nilai tidak kosong berisi 1–128 huruf, angka, garis bawah, atau tanda hubung. Badan permintaan dibatasi 2048 byte. Modul tidak mendeklarasikan titik masuk API saat nonaktif.
 
-Saat dimulai, modul menerbitkan `study-language-en:gamePack` melalui `system:contracts` untuk katalog Permainan opsional dan pencarian global. Pertanyaan, jawaban, dan mode tersedia di `data/games.json`.
+Saat dimulai, modul menerbitkan `study-language-en:gamePack` melalui `system:contracts` untuk katalog Permainan opsional dan pencarian global. Di `data/games.json`, pilih kelompok transformasi dan aturan dengan `source.set` dan `source.rule`. Kata yang terlihat harus memiliki penanda kelompok. Penyedia membaca ejaan lengkap dari `forms` di `data/library/schema.json`. Study menangani pembentukan kata dengan akhiran. Hanya teka-teki pelabuhan yang menyimpan pasangan langsung.
 
 ## Konfigurasi
 

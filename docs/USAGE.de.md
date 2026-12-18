@@ -18,7 +18,7 @@ Nach Abschluss lässt sich der Sprachführer über ? wiederholen. Er kann Detail
 
 Administratoren können in den Einstellungen dieses Sprachmoduls eine optionale Stimmen-ID speichern. Sie wirkt nur mit konfiguriertem ElevenLabs-Dienst; gebündelte Aufnahmen behalten ihre Originalstimmen. Entfernen Sie die benutzerdefinierte Stimmen-ID, damit die Sprachausgabe wieder die im englischen Sprachpaket festgelegte Stimme verwendet.
 
-Öffne bei aktivierten Spielen /games und suche nach **Pluralrätsel**. Wähle die Buchstabenwerkstatt und spiele allein. Lege zu child die Buchstaben von children.
+Öffne bei aktivierten Spielen /games und suche nach **Pluralrätsel**. Wähle die Buchstabenwerkstatt und spiele allein. Lege zu child die Buchstaben von children. Spiele verwenden die mitgelieferte Lernbibliothek. Persönliche Karten bleiben privat.
 
 ## Erwartete Ergebnisse
 

@@ -8,7 +8,7 @@ Lernen Sie englische Schrift, Wörter und Sätze mit einem Sprachpaket in Cognis
 - Verknüpften Karten folgen, um den Aufbau von Wörtern und Sätzen zu verstehen.
 - Verfügbare Schreibmuster üben und passende Aufnahmen anhören.
 - Mit Einstiegsdecks wie Englisches Alphabet und Erste englische Wörter lernen oder ein exaktes Wort im Wörterbuch suchen.
-- Mit aktivierten Spielen verfügbar sind Unregelmäßiges Simple Past, Pluralrätsel, Hafenrätsel.
+- Mit aktivierten Spielen verfügbar sind Simple Past, Pluralrätsel, Hafenrätsel.
 
 ## Vor dem Start
 

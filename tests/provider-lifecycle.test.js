@@ -80,15 +80,13 @@ test("enable-disable-enable releases every live language contribution while reta
             games.map((game) => game.id),
             ["past-tense", "plural-puzzle", "harbor-riddles"],
         );
-        assert.deepEqual(
-            games.map((game) => game.pairs.length),
-            [16, 16, 9],
-        );
         assert.equal(new Map(games[0].pairs).get("go"), "went");
         assert.equal(new Map(games[1].pairs).get("child"), "children");
         assert.deepEqual(games[2].modes, ["mystery"]);
         for (const game of games) {
             assert.ok(game.modes.length);
+            assert.ok(game.pairs.length >= 2 && game.pairs.length <= 1000);
+            assert.equal(Object.hasOwn(game, "source"), false);
             assert.equal(new Set(game.modes).size, game.modes.length);
             assert.deepEqual(Object.keys(game.title).sort(), [
                 "de",

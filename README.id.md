@@ -8,7 +8,7 @@ Pelajari tulisan, kata, dan kalimat bahasa Inggris melalui paket bahasa di Cogni
 - Ikuti kartu terkait untuk memahami susunan kata dan kalimat.
 - Berlatih menggambar bila pola tulisan tersedia dan dengarkan rekaman yang sesuai.
 - Pelajari dek awal seperti Alfabet Inggris dan Kata Inggris Pertama, atau cari kata persis melalui kamus.
-- Jika Permainan aktif, coba Bentuk Lampau Tak Beraturan, Teka-teki Jamak, Teka-teki Pelabuhan.
+- Jika Permainan aktif, coba Bentuk Lampau, Teka-teki Jamak, Teka-teki Pelabuhan.
 
 ## Sebelum Memulai
 

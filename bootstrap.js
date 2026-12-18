@@ -1,4 +1,4 @@
-import games from "./data/games.json" with { type: "json" };
+import { readGamePack } from "./api/games/index.js";
 import { Configuration } from "./api/configuration.js";
 import { readAudioInventory } from "./api/audio/inventory.js";
 import { createAudioProvider } from "./api/audio/index.js";
@@ -208,7 +208,10 @@ export async function bootstrapModule(ctx) {
             members: { games: "object" },
             description: "English practice games",
         });
-        ctx.contributePublicCapability(gameContract, games);
+        ctx.contributePublicCapability(
+            gameContract,
+            await readGamePack(options.contentRoot),
+        );
         ctx.flow.extend(
             "bootstrap-platform",
             "register-flows",

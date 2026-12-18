@@ -8,7 +8,7 @@ Das Englisch-Paket stellt Sprachinhalte, Wörterbuchergänzungen, Schreibmuster 
 
 Die administratorgeschützten Routen `GET`, `PUT` und `DELETE /api/v1/modules/study-language-en/config` führen die Lese-, Speicher- und Löschabläufe des Moduls aus. PUT akzeptiert `voiceId` als Zeichenfolge: leer entfernt die Vorgabe, nichtleere Werte enthalten 1–128 Buchstaben, Ziffern, Unterstriche oder Bindestriche. Der Anfragekörper ist auf 2048 Byte begrenzt. Das Modul deklariert keinen deaktivierten API-Einstiegspunkt.
 
-Beim Start veröffentlicht das Modul `study-language-en:gamePack` über `system:contracts` für die optionale Spielübersicht und die globale Suche. Aufgaben, Antworten und Spielarten stehen in `data/games.json`.
+Beim Start veröffentlicht das Modul `study-language-en:gamePack` über `system:contracts` für die optionale Spielübersicht und die globale Suche. Wähle in `data/games.json` mit `source.set` und `source.rule` eine Transformationsgruppe und eine Regel. Sichtbare Wörter benötigen das Gruppenmerkmal. Der Anbieter liest vollständige Wortformen aus `forms` in `data/library/schema.json`. Study übernimmt die Bildung mit Endungen. Nur die Hafenrätsel enthalten eigene Paare.
 
 ## Konfiguration
 
