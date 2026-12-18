@@ -8,6 +8,8 @@ Paket bahasa Inggris menyediakan konten bahasa, pengayaan kamus, pola tulisan, d
 
 Rute khusus administrator `GET`, `PUT`, dan `DELETE /api/v1/modules/study-language-en/config` menjalankan alur baca, simpan, dan hapus modul. PUT menerima string `voiceId`: kosong menghapus penggantian suara; nilai tidak kosong berisi 1–128 huruf, angka, garis bawah, atau tanda hubung. Badan permintaan dibatasi 2048 byte. Modul tidak mendeklarasikan titik masuk API saat nonaktif.
 
+Saat dimulai, modul menerbitkan `study-language-en:gamePack` melalui `system:contracts` untuk katalog Permainan opsional dan pencarian global. Pertanyaan, jawaban, dan mode tersedia di `data/games.json`.
+
 ## Konfigurasi
 
 `voiceId` opsional memilih suara yang dihasilkan tanpa mengubah asal rekaman bawaan. Konfigurasi disimpan melalui `db:executor` dalam tabel milik modul `module_study_language_en_config`, bertahan saat nonaktif/dimulai ulang, dan dibersihkan saat pencopotan. Skema Pustaka, manifes konten, dek awal, serta inventaris referensi berada di `data/`; ketersediaan berasal dari inventaris tersebut, bukan jumlah tetap dalam manual.

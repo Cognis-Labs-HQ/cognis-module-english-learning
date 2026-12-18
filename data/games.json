@@ -1,0 +1,90 @@
+{
+    "games": [
+        {
+            "id": "past-tense",
+            "title": {
+                "en": "Irregular Past Tense",
+                "de": "Unregelmäßiges Simple Past",
+                "id": "Bentuk Lampau Tak Beraturan",
+                "ja": "不規則動詞の過去形"
+            },
+            "modes": ["choice", "recall", "tiles", "orbit"],
+            "tags": ["English", "verbs"],
+            "pairs": [
+                ["go", "went"],
+                ["run", "ran"],
+                ["see", "saw"],
+                ["take", "took"],
+                ["write", "wrote"],
+                ["catch", "caught"],
+                ["teach", "taught"],
+                ["think", "thought"],
+                ["bring", "brought"],
+                ["find", "found"],
+                ["fly", "flew"],
+                ["drink", "drank"],
+                ["swim", "swam"],
+                ["choose", "chose"],
+                ["break", "broke"],
+                ["leave", "left"]
+            ]
+        },
+        {
+            "id": "plural-puzzle",
+            "title": {
+                "en": "Plural Puzzle",
+                "de": "Pluralrätsel",
+                "id": "Teka-teki Jamak",
+                "ja": "複数形パズル"
+            },
+            "modes": ["match", "tiles", "verdict", "memory"],
+            "tags": ["English", "nouns"],
+            "pairs": [
+                ["child", "children"],
+                ["tooth", "teeth"],
+                ["foot", "feet"],
+                ["goose", "geese"],
+                ["mouse", "mice"],
+                ["woman", "women"],
+                ["man", "men"],
+                ["leaf", "leaves"],
+                ["knife", "knives"],
+                ["life", "lives"],
+                ["loaf", "loaves"],
+                ["shelf", "shelves"],
+                ["city", "cities"],
+                ["box", "boxes"],
+                ["watch", "watches"],
+                ["baby", "babies"]
+            ]
+        },
+        {
+            "id": "harbor-riddles",
+            "title": {
+                "en": "Harbor Riddles",
+                "de": "Hafenrätsel",
+                "id": "Teka-teki Pelabuhan",
+                "ja": "港のなぞなぞ"
+            },
+            "modes": ["mystery"],
+            "tags": ["English", "reading"],
+            "pairs": [
+                ["I light up the night sky without a single bulb.", "moon"],
+                [
+                    "My basket hangs below me as I float through the sky.",
+                    "balloon"
+                ],
+                [
+                    "My light warns sailors to stay away from the rocks.",
+                    "beacon"
+                ],
+                ["I have wings and a beak. I soar above the waves.", "gull"],
+                ["I cross the water when the wind fills my sails.", "boat"],
+                ["I breathe through gills and steer with my tail.", "fish"],
+                ["I bob on the waves to mark a spot in the water.", "buoy"],
+                ["Drop me to the seabed to keep a ship in place.", "anchor"],
+                ["I walk sideways and carry a pair of claws.", "crab"]
+            ]
+        }
+    ]
+}

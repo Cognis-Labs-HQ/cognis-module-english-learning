@@ -8,6 +8,8 @@ Das Englisch-Paket stellt Sprachinhalte, Wörterbuchergänzungen, Schreibmuster 
 
 Die administratorgeschützten Routen `GET`, `PUT` und `DELETE /api/v1/modules/study-language-en/config` führen die Lese-, Speicher- und Löschabläufe des Moduls aus. PUT akzeptiert `voiceId` als Zeichenfolge: leer entfernt die Vorgabe, nichtleere Werte enthalten 1–128 Buchstaben, Ziffern, Unterstriche oder Bindestriche. Der Anfragekörper ist auf 2048 Byte begrenzt. Das Modul deklariert keinen deaktivierten API-Einstiegspunkt.
 
+Beim Start veröffentlicht das Modul `study-language-en:gamePack` über `system:contracts` für die optionale Spielübersicht und die globale Suche. Aufgaben, Antworten und Spielarten stehen in `data/games.json`.
+
 ## Konfiguration
 
 Die optionale `voiceId` wählt erzeugte Sprache ohne Änderung der Herkunft gebündelter Aufnahmen. Einstellungen liegen über `db:executor` in der moduleigenen Tabelle `module_study_language_en_config`, überstehen Deaktivierung und Neustart und werden bei Deinstallation entfernt. Bibliotheksschema, Inhaltsmanifest, Startdecks und Referenzinventare liegen unter `data/`; diese Inventare bestimmen die Verfügbarkeit statt festgeschriebener Gesamtzahlen im Handbuch.
