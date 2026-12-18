@@ -18,6 +18,8 @@ Use ? to replay the language guide after completion. The guide can open card det
 
 Administrators can optionally save a voice ID in this language module's Settings. It selects a voice only when the separate ElevenLabs service is configured; bundled recordings keep their original voices. Clear the override to use the voice specified by the English language pack for synthesized speech.
 
+With Games enabled, open /games and search for **Plural Puzzle**. Select Letter Workshop and play solo. For child, arrange the letters to spell children. Games use the bundled Study library. Personal cards stay private.
+
 ## Expected Results
 
 The selected layer displays provider content through the host Study interface. Available audio plays for its matching entry; unavailable optional synthesis does not prevent browsing.

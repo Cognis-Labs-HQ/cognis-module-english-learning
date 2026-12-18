@@ -18,6 +18,8 @@ Gunakan ? untuk mengulang panduan bahasa setelah selesai. Panduan dapat membuka 
 
 Administrator dapat menyimpan ID suara opsional di pengaturan modul bahasa ini. Pilihan tersebut hanya berlaku bila layanan ElevenLabs terpisah terkonfigurasi; rekaman bawaan mempertahankan suara aslinya. Kosongkan ID suara agar sintesis kembali menggunakan suara yang ditetapkan oleh paket bahasa Inggris.
 
+Jika Permainan aktif, buka /games dan cari **Teka-teki Jamak**. Pilih Bengkel Huruf lalu main sendiri. Untuk child, susun huruf menjadi children. Permainan menggunakan pustaka bawaan Study. Kartu pribadi tetap privat.
+
 ## Hasil yang Diharapkan
 
 Lapisan pilihan menampilkan konten penyedia melalui antarmuka Study. Audio yang tersedia diputar untuk entri terkait; sintesis opsional yang tidak tersedia tidak menghalangi penjelajahan.

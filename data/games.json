@@ -1,0 +1,62 @@
+{
+    "games": [
+        {
+            "id": "past-tense",
+            "title": {
+                "en": "Simple Past",
+                "de": "Simple Past",
+                "id": "Bentuk Lampau",
+                "ja": "動詞の過去形"
+            },
+            "modes": ["choice", "recall", "tiles", "orbit"],
+            "tags": ["English", "verbs"],
+            "source": {
+                "set": "english-verb",
+                "rule": "past"
+            }
+        },
+        {
+            "id": "plural-puzzle",
+            "title": {
+                "en": "Plural Puzzle",
+                "de": "Pluralrätsel",
+                "id": "Teka-teki Jamak",
+                "ja": "複数形パズル"
+            },
+            "modes": ["match", "tiles", "verdict", "memory"],
+            "tags": ["English", "nouns"],
+            "source": {
+                "set": "english-noun",
+                "rule": "plural"
+            }
+        },
+        {
+            "id": "harbor-riddles",
+            "title": {
+                "en": "Harbor Riddles",
+                "de": "Hafenrätsel",
+                "id": "Teka-teki Pelabuhan",
+                "ja": "港のなぞなぞ"
+            },
+            "modes": ["mystery"],
+            "tags": ["English", "reading"],
+            "pairs": [
+                ["I light up the night sky without a single bulb.", "moon"],
+                [
+                    "My basket hangs below me as I float through the sky.",
+                    "balloon"
+                ],
+                [
+                    "My light warns sailors to stay away from the rocks.",
+                    "beacon"
+                ],
+                ["I have wings and a beak. I soar above the waves.", "gull"],
+                ["I cross the water when the wind fills my sails.", "boat"],
+                ["I breathe through gills and steer with my tail.", "fish"],
+                ["I bob on the waves to mark a spot in the water.", "buoy"],
+                ["Drop me to the seabed to keep a ship in place.", "anchor"],
+                ["I walk sideways and carry a pair of claws.", "crab"]
+            ]
+        }
+    ]
+}
