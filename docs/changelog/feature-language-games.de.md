@@ -1,6 +1,6 @@
 # Englischspiele
 
-**Funktionszweig** `feature-language-games`
+**Feature-Zweig:** feature-language-games
 
 ## Grammatik üben und Hafenrätsel lösen
 

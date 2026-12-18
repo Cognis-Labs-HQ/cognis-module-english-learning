@@ -1,6 +1,6 @@
 # 英語ゲーム
 
-**機能ブランチ** `feature-language-games`
+**機能ブランチ:** feature-language-games
 
 ## 文法練習と港のなぞなぞ
 

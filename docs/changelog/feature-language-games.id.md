@@ -1,6 +1,6 @@
 # Permainan Bahasa Inggris
 
-**Cabang fitur** `feature-language-games`
+**Cabang Fitur:** feature-language-games
 
 ## Latih tata bahasa dan pecahkan teka-teki pelabuhan
 

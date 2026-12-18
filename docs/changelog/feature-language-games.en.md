@@ -1,6 +1,6 @@
 # English Games
 
-**Feature branch** `feature-language-games`
+**Feature Branch:** feature-language-games
 
 ## Practise grammar and solve harbor riddles
 
