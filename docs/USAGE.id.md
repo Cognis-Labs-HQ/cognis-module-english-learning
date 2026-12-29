@@ -22,6 +22,8 @@ Jika Permainan aktif, buka /games dan cari **Teka-teki Jamak**. Pilih Bengkel Hu
 
 Jika versi Study dan Permainan yang terpasang mendukung permainan pustaka langsung, cari **Bentuk lampau sederhana dalam kalimat**. Pilih Ketik jawaban atau Pilihan ganda dan masukkan bentuk kata kerja dalam tanda kurung. Dalam **Susun kalimat Inggris (petunjuk bahasa Indonesia)**, pilih Bengkel Kalimat dan susun kata bahasa Inggris menjadi kalimat yang sesuai dengan arti bahasa Indonesia. Petunjuk bahasa Jerman dan Jepang juga tersedia. Pilih paket **Pribadi & kelas** untuk berfokus pada kartu pribadi dan kelas yang dapat dibaca; paket muncul jika tersedia cukup kartu yang sesuai. Latihan pustaka langsung dimainkan sendiri, bukan di ruang berbagi atau kompetisi peringkat.
 
+Dalam **Tata Bahasa Campuran dalam Kalimat**, tentukan bentuk yang benar dari konteks kalimat alih-alih melatih satu aturan tertentu. Dalam **Lengkapi Kata dalam Konteks (Petunjuk Indonesia)**, gunakan arti kata yang hilang dan terjemahan seluruh kalimat. Versi Jerman dan Jepang juga tersedia. Untuk tantangan lebih besar pada paket susunan kalimat, pilih Ketik jawaban dan tulis seluruh kalimat Inggris yang terdaftar, termasuk tanda baca dan huruf besar kecil.
+
 ## Hasil yang Diharapkan
 
 Lapisan pilihan menampilkan konten penyedia melalui antarmuka Study. Audio yang tersedia diputar untuk entri terkait; sintesis opsional yang tidak tersedia tidak menghalangi penjelajahan.

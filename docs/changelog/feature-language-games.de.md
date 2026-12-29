@@ -18,6 +18,10 @@ Die öffentliche Grammatiksammlung ergänzt die dritte Person Singular, Partizip
 
 Öffentliche Grammatikspiele verwenden alle geeigneten von Study gelieferten Formen einschließlich der durch Endungen gebildeten Wörter. Fehlt diese Fähigkeit, stehen nur die eigenständigen Hafenrätsel zur Verfügung. Spiel- und fokussierte Sammlungstitel stammen aus den XML-Sprachressourcen des Moduls.
 
+## Wörter und Grammatik im Kontext vertiefen
+
+Übe gemischte Wortformen ohne vorgegebene Grammatikregel, ergänze Wörter mithilfe übersetzter Wortbedeutungen und Sätze, oder schreibe einen vollständigen englischen Satz statt Wörter zu ordnen.
+
 ## Commits
 
 - [d2b5d25](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/d2b5d2598e21f46876aa19f95702c9f25617899b)

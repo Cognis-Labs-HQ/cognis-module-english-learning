@@ -18,6 +18,10 @@ Kumpulan tata bahasa publik menambahkan bentuk orang ketiga tunggal, partisipel,
 
 Permainan tata bahasa publik sekarang menggunakan semua bentuk yang sesuai dari Study, termasuk bentuk dengan akhiran. Jika kapabilitas itu tidak tersedia, hanya teka-teki mandiri yang diterbitkan. Judul permainan dan paket terfokus berasal dari sumber bahasa XML modul.
 
+## Perdalam tata bahasa dan kosakata dalam konteks
+
+Latih berbagai bentuk tanpa aturan tata bahasa yang ditentukan, lengkapi kosakata memakai terjemahan kata dan kalimat, atau ketik seluruh kalimat Inggris alih-alih menyusun kata.
+
 ## Komit
 
 - [d2b5d25](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/d2b5d2598e21f46876aa19f95702c9f25617899b)

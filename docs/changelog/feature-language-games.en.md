@@ -18,6 +18,10 @@ The public grammar collection adds third-person forms, participles and adjective
 
 Public grammar games now use all eligible forms returned by Study, including suffix-generated forms. Hosts without that capability provide only the standalone riddles. Game and focused-deck titles resolve from the module’s XML language resources.
 
+## Build deeper contextual fluency
+
+Practise mixed forms without a predetermined grammar rule, fill in vocabulary using translated word and sentence context, or type a complete authored English sentence instead of arranging tiles.
+
 ## Commits
 
 - [d2b5d25](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/d2b5d2598e21f46876aa19f95702c9f25617899b)

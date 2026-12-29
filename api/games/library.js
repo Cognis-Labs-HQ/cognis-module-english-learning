@@ -62,20 +62,42 @@ function contextPairs(entries, byId, selector, transformations) {
     for (const sentence of entries) {
         if (!visibleEntry(sentence, "sentences")) continue;
         for (const reference of references(sentence, "words")) {
+            const transformation = reference.transformation;
             if (
-                !matchesDirectTransformation(reference.transformation, selector)
+                !transformation ||
+                (!selector.mixed &&
+                    !matchesDirectTransformation(transformation, selector))
             )
                 continue;
             const entry = byId.get(reference.entryId);
             if (!visibleEntry(entry, "words")) continue;
-            const form = generated(
-                entry,
-                reference.transformation,
-                transformations,
-            );
+            const form = generated(entry, transformation, transformations);
             if (!form) continue;
             const pair = cloze(sentence.label, form.value, entry.label);
             if (pair) pairs.push(pair);
+        }
+    }
+    return pairs;
+}
+
+function contextualVocabularyPairs(entries, byId, selector, transformations) {
+    const pairs = [];
+    for (const sentence of entries) {
+        if (!visibleEntry(sentence, "sentences")) continue;
+        const translation = definition(sentence, byId, selector.locale);
+        if (!translation) continue;
+        for (const reference of references(sentence, "words")) {
+            const entry = byId.get(reference.entryId);
+            if (!visibleEntry(entry, "words")) continue;
+            const meaning = definition(entry, byId, selector.locale);
+            if (!meaning) continue;
+            const form = reference.transformation
+                ? generated(entry, reference.transformation, transformations)
+                      ?.value
+                : entry.label;
+            if (!form || label(meaning) === label(form)) continue;
+            const pair = cloze(sentence.label, form, meaning);
+            if (pair) pairs.push([`${pair[0]} — ${translation}`, pair[1]]);
         }
     }
     return pairs;
@@ -119,6 +141,13 @@ function candidates(entries, byId, selector, transformations) {
         );
     if (selector.type === "context")
         return contextPairs(entries, byId, selector, transformations);
+    if (selector.type === "contextualVocabulary")
+        return contextualVocabularyPairs(
+            entries,
+            byId,
+            selector,
+            transformations,
+        );
     if (selector.type === "meaning")
         return meaningPairs(entries, byId, selector);
     if (selector.type === "pronunciation") return pronunciationPairs(entries);

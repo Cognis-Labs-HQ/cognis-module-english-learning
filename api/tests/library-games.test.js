@@ -191,7 +191,10 @@ test("dynamic form, pronunciation, meaning and contextual tasks use canonical ac
         ["彼女は私の自転車を修理した。", "She repaired my bicycle."],
         ["私たちは小包を送った。", "We sent the parcel."],
     ]);
-    assert.deepEqual(games.get("library-sequence-ja-mine").modes, ["sequence"]);
+    assert.deepEqual(games.get("library-sequence-ja-mine").modes, [
+        "sequence",
+        "recall",
+    ]);
     assert.deepEqual(games.get("library-ipa-mine").pairs, [
         ["/rɪˈpɛər/", "repair"],
         ["/sɛnd/", "send"],
@@ -256,6 +259,82 @@ test("ambiguous prompts and unusable pairs are skipped instead of inventing answ
     assert.deepEqual(buildLibraryGames({ entries: [], transformations: {} }), {
         games: [],
     });
+});
+
+test("mixed grammar and bilingual vocabulary completion use authored context rather than invented sentences", () => {
+    const fixture = practiceFixture();
+    fixture.entries.push(
+        word("parcel", "parcel", "global", "/ˈpɑːrsəl/", "parcel-meaning"),
+        meaning("parcel-meaning", { ja: "小包" }),
+        sentence(
+            "third-context",
+            "She jumps high.",
+            "global",
+            "jump",
+            "third-meaning",
+            "third-person",
+        ),
+        meaning("third-meaning", { ja: "彼女は高く跳ぶ。" }),
+        sentence(
+            "repeat-context",
+            "The parcel is a parcel.",
+            "global",
+            "parcel",
+            "repeat-meaning",
+        ),
+        meaning("repeat-meaning", { ja: "それは小包です。" }),
+    );
+    fixture.transformations.jump.push({
+        setId: "english-verb",
+        path: ["third-person"],
+        value: "jumps",
+    });
+    fixture.entries
+        .find((entry) => entry.id === "send-context")
+        .references.push({
+            relation: "words",
+            entryId: "parcel",
+            position: 3,
+        });
+    fixture.entries.find(
+        (entry) => entry.id === "repeat-context",
+    ).references[0] = {
+        relation: "words",
+        entryId: "parcel",
+        position: 1,
+    };
+    const games = gameMap(buildLibraryGames(fixture));
+    const mixed = new Map(games.get("library-mixed-context").pairs);
+    assert.equal(mixed.get("She ___ high. (jump)"), "jumps");
+    assert.equal(mixed.get("We ___ the parcel. (send)"), "sent");
+    assert.equal(mixed.has("He ___ out and went home. (go)"), false);
+    const contextual = new Map(
+        games.get("library-context-vocabulary-ja-mine").pairs,
+    );
+    assert.equal(
+        contextual.get("We ___ the parcel. (送る) — 私たちは小包を送った。"),
+        "sent",
+    );
+    assert.equal(
+        contextual.get("We sent the ___. (小包) — 私たちは小包を送った。"),
+        "parcel",
+    );
+    assert.equal(
+        contextual.get(
+            "She ___ my bicycle. (修理する) — 彼女は私の自転車を修理した。",
+        ),
+        "repaired",
+    );
+    const combined = games.get("library-context-vocabulary-ja").pairs;
+    assert.equal(
+        combined.some(([prompt]) => prompt.includes("The parcel is")),
+        false,
+    );
+    assert.equal(
+        combined.some(([prompt]) => prompt.includes("repairing")),
+        false,
+    );
+    assert.equal(games.has("library-context-vocabulary-de"), false);
 });
 
 test("valid canonical forms that keep the base spelling remain learnable", () => {
@@ -357,6 +436,16 @@ test("dynamic provider next read follows edits and newly inaccessible content wi
         "reassembled",
     );
     assert.equal(new Map(next.get("library-past").pairs).has("send"), false);
+    assert.equal(next.has("library-context-vocabulary-ja-mine"), false);
+    const context = next.get("library-context-vocabulary-ja").pairs;
+    assert.equal(
+        context.some(([prompt]) => prompt.includes("parcel")),
+        false,
+    );
+    assert.equal(
+        context.some(([prompt]) => prompt.includes("bicycle")),
+        false,
+    );
     assert.equal(
         next
             .get("library-past-context")
@@ -435,6 +524,10 @@ test("bundled library provides substantial sentence, vocabulary and pronunciatio
         assert.ok(games.get("library-vocabulary-" + locale).pairs.length > 200);
         assert.ok(games.get("library-sentences-" + locale).pairs.length > 200);
         assert.ok(games.get("library-sequence-" + locale).pairs.length > 200);
+        assert.ok(
+            games.get("library-context-vocabulary-" + locale).pairs.length >
+                100,
+        );
     }
     assert.ok(games.get("library-ipa").pairs.length > 200);
     assert.ok([...games.keys()].every((key) => !key.endsWith("-mine")));

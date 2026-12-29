@@ -22,6 +22,8 @@ With Games enabled, open /games and search for **Plural Puzzle**. Select Letter 
 
 When the installed Study and Games versions support live Library games, search for **Simple Past In Sentences**, choose Typed recall or Multiple choice, and supply the requested form of the verb in parentheses. For **Build An English Sentence (Japanese Clue)**, choose Sentence Workshop and arrange the English words into the authored sentence matching the Japanese meaning. German and Indonesian clue decks are also available. Choose a **Personal And Class** deck to focus on your personal and readable class entries; it appears only with enough suitable cards. These live Library exercises are solo practice, not shared rooms or ranked competition.
 
+In **Mixed Grammar In Sentences**, determine the correct form from the sentence instead of practising a single predetermined rule. In **Complete The Word In Context (Japanese Clue)**, use the missing word’s translated meaning and the full sentence translation to complete the English gap. German and Indonesian versions are available too. For a greater challenge in a sentence-building deck, choose Typed recall and enter the whole authored English sentence, including punctuation and capitalization.
+
 ## Expected Results
 
 The selected layer displays provider content through the host Study interface. Available audio plays for its matching entry; unavailable optional synthesis does not prevent browsing.

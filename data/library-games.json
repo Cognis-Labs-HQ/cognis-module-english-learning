@@ -295,7 +295,7 @@
         },
         {
             "id": "library-sequence-de",
-            "modes": ["sequence"],
+            "modes": ["sequence", "recall"],
             "tags": ["English", "sentences", "word order"],
             "source": {
                 "type": "meaning",
@@ -309,7 +309,7 @@
         },
         {
             "id": "library-sequence-id",
-            "modes": ["sequence"],
+            "modes": ["sequence", "recall"],
             "tags": ["English", "sentences", "word order"],
             "source": {
                 "type": "meaning",
@@ -323,7 +323,7 @@
         },
         {
             "id": "library-sequence-ja",
-            "modes": ["sequence"],
+            "modes": ["sequence", "recall"],
             "tags": ["English", "sentences", "word order"],
             "source": {
                 "type": "meaning",
@@ -334,6 +334,50 @@
             },
             "titleKey": "module.study.language.en.games.library.sequence.ja.title",
             "focusTitleKey": "module.study.language.en.games.library.sequence.ja.focus.title"
+        },
+        {
+            "id": "library-mixed-context",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "grammar", "sentences"],
+            "source": {
+                "type": "context",
+                "mixed": true
+            },
+            "titleKey": "module.study.language.en.games.library.mixed.context.title",
+            "focusTitleKey": "module.study.language.en.games.library.mixed.context.focus.title"
+        },
+        {
+            "id": "library-context-vocabulary-de",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "vocabulary", "sentences"],
+            "source": {
+                "type": "contextualVocabulary",
+                "locale": "de"
+            },
+            "titleKey": "module.study.language.en.games.library.context.vocabulary.de.title",
+            "focusTitleKey": "module.study.language.en.games.library.context.vocabulary.de.focus.title"
+        },
+        {
+            "id": "library-context-vocabulary-id",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "vocabulary", "sentences"],
+            "source": {
+                "type": "contextualVocabulary",
+                "locale": "id"
+            },
+            "titleKey": "module.study.language.en.games.library.context.vocabulary.id.title",
+            "focusTitleKey": "module.study.language.en.games.library.context.vocabulary.id.focus.title"
+        },
+        {
+            "id": "library-context-vocabulary-ja",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "vocabulary", "sentences"],
+            "source": {
+                "type": "contextualVocabulary",
+                "locale": "ja"
+            },
+            "titleKey": "module.study.language.en.games.library.context.vocabulary.ja.title",
+            "focusTitleKey": "module.study.language.en.games.library.context.vocabulary.ja.focus.title"
         }
     ]
 }
