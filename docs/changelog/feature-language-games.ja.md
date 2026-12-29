@@ -10,7 +10,17 @@
 
 「動詞の過去形」で規則動詞と不規則動詞を練習できます。「動詞の過去形」と「複数形パズル」は学習ライブラリの語形を使用します。
 
+## 実際の文と個人・クラスのコンテンツで練習
+
+公開の文法ゲームに三人称単数、分詞、形容詞の比較級・最上級を追加します。Study とゲームの連携契約により、現在のライブラリから語形の練習、登録済みの文の穴埋め、意味や発音の対応、日本語・ドイツ語・インドネシア語のヒントを用いた英文の並べ替えができます。自分とクラスのデッキは一人用のままで、新しく読み込むたびに閲覧可能なカードを反映します。
+
+## Study の正規の変形機能と言語リソースのタイトル
+
+公開の文法ゲームには、接尾辞で生成される形を含む Study の適切な変形結果を使用します。この機能がない場合は独立したなぞなぞのみを公開します。ゲームと絞り込み用デッキの名前はモジュールの XML 言語リソースから取得します。
+
 ## コミット
 
 - [d2b5d25](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/d2b5d2598e21f46876aa19f95702c9f25617899b)
 - [09e262d](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/09e262d44c3fd04eb58cccec4f6bd736e10161d2)
+- [9588f6d](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/9588f6d7431607467bdcec2218ca518a0d90ce71)
+- [4545769](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/45457695d7cd38c8e8b55356a48f310aff1ff0ce)

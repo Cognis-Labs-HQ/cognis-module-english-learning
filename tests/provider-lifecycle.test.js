@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { bootstrapModule } from "../bootstrap.js";
 import { withConfiguration } from "../api/tests/configuration-context.js";
+import { publicPracticeForms } from "../api/tests/game-context.js";
 
 test("enable-disable-enable releases every live language contribution while retaining imported data", async () => {
     let ingestions = 0;
@@ -44,6 +45,50 @@ test("enable-disable-enable releases every live language contribution while reta
                         async deleteContentPack() {
                             assert.fail("Disable must retain content");
                         },
+                        ...(cycle === 1
+                            ? {
+                                  resolvePracticeForms: publicPracticeForms,
+                                  async readPracticeContent(actor, schema) {
+                                      assert.deepEqual(actor, {
+                                          accountId: "learner",
+                                          role: "user",
+                                      });
+                                      assert.equal(schema, "english");
+                                      return {
+                                          entries: [
+                                              {
+                                                  id: "jump",
+                                                  label: "jump",
+                                                  scope: "user",
+                                                  layer: "words",
+                                              },
+                                              {
+                                                  id: "recolour",
+                                                  label: "recolour",
+                                                  scope: "class",
+                                                  layer: "words",
+                                              },
+                                          ],
+                                          transformations: {
+                                              jump: [
+                                                  {
+                                                      setId: "english-verb",
+                                                      path: ["past"],
+                                                      value: "jumped",
+                                                  },
+                                              ],
+                                              recolour: [
+                                                  {
+                                                      setId: "english-verb",
+                                                      path: ["past"],
+                                                      value: "recoloured",
+                                                  },
+                                              ],
+                                          },
+                                      };
+                                  },
+                              }
+                            : {}),
                         transformationModel: "generated",
                         registerLookupProvider(provider) {
                             return register(library, provider.id, provider);
@@ -78,11 +123,48 @@ test("enable-disable-enable releases every live language contribution while reta
         const { games } = capability.get(gameContract);
         assert.deepEqual(
             games.map((game) => game.id),
-            ["past-tense", "plural-puzzle", "harbor-riddles"],
+            cycle === 0
+                ? ["harbor-riddles"]
+                : [
+                      "past-tense",
+                      "plural-puzzle",
+                      "third-person-forms",
+                      "ing-forms",
+                      "past-participle-forms",
+                      "comparative-forms",
+                      "superlative-forms",
+                      "harbor-riddles",
+                  ],
         );
-        assert.equal(new Map(games[0].pairs).get("go"), "went");
-        assert.equal(new Map(games[1].pairs).get("child"), "children");
-        assert.deepEqual(games[2].modes, ["mystery"]);
+        if (cycle === 1) {
+            assert.equal(new Map(games[0].pairs).get("go"), "went");
+            assert.equal(new Map(games[1].pairs).get("child"), "children");
+        }
+        assert.deepEqual(games.at(-1).modes, ["mystery"]);
+        const sourceName = "study-language-en:gameSource";
+        assert.equal(capability.has(sourceName), cycle === 1);
+        if (cycle === 1) {
+            assert.deepEqual(contracts.get(sourceName).members, {
+                read: "function",
+            });
+            const { games } = await capability.get(sourceName).read({
+                accountId: "learner",
+                role: "user",
+            });
+            assert.deepEqual(
+                games.find((game) => game.id === "library-past-mine").pairs,
+                [
+                    ["jump", "jumped"],
+                    ["recolour", "recoloured"],
+                ],
+            );
+            assert.equal(
+                new Map(capability.get(gameContract).games[0].pairs).has(
+                    "recolour",
+                ),
+                false,
+            );
+        }
         for (const game of games) {
             assert.ok(game.modes.length);
             assert.ok(game.pairs.length >= 2 && game.pairs.length <= 1000);
@@ -114,7 +196,13 @@ test("enable-disable-enable releases every live language contribution while reta
                 "study-language-en:tutorials",
             ),
         );
+        const staleSource = capability.get(sourceName);
         dispose();
+        if (staleSource)
+            await assert.rejects(
+                staleSource.read({ accountId: "learner", role: "user" }),
+                /study_language_games_unavailable/,
+            );
         for (const release of scopedDisposers.reverse()) release();
         assert.equal(
             contracts.size +

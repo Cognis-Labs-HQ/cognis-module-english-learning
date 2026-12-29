@@ -1,36 +1,45 @@
 import { readContentLayers } from "../reuse/content.js";
+import {
+    playablePairs,
+    transformedFormCandidates,
+    validModes,
+} from "./pairs.js";
+import { loadGameTitles } from "./titles.js";
 import selection from "../../data/games.json" with { type: "json" };
-import schema from "../../data/library/schema.json" with { type: "json" };
 
-export function formPairs(words, source, transformSets) {
-    const family = transformSets.find((set) => set.id === source.set);
-    const rule = family?.rules.find((entry) => entry.id === source.rule);
-    if (!rule?.forms) throw new Error("unknown_game_transform");
-
-    const pairs = [];
-    const prompts = new Set();
-    const answers = new Set();
-    for (const word of words) {
-        if (word.hidden || !word.tags?.includes(family.flag)) continue;
-        // Only whole-word overrides already publish an exact spelling.
-        // Suffix rules and chained transformations belong to the host resolver.
-        const form = rule.forms[word.label];
-        if (form?.removeSuffix !== word.label || !form.append) continue;
-        if (prompts.has(word.label) || answers.has(form.append)) continue;
-        prompts.add(word.label);
-        answers.add(form.append);
-        pairs.push([word.label, form.append]);
-    }
-    return pairs;
+export function formPairs(words, source, transformations) {
+    return playablePairs(
+        transformedFormCandidates(
+            words,
+            { set: source.set, rules: [source.rule] },
+            transformations,
+        ),
+    );
 }
 
-export async function readGamePack(contentRoot) {
-    const layers = await readContentLayers(contentRoot, ["words"]);
-    const words = layers.get("words");
-    const games = selection.games.map(({ source, ...game }) => {
-        if (!source) return game;
-        const pairs = formPairs(words, source, schema.transformSets);
-        return { ...game, pairs };
-    });
+export async function readGamePack(
+    contentRoot,
+    resolvePracticeForms,
+    resolveTitle = loadGameTitles(),
+) {
+    const words =
+        typeof resolvePracticeForms === "function"
+            ? (await readContentLayers(contentRoot, ["words"])).get("words")
+            : [];
+    const transformations = words.length
+        ? resolvePracticeForms("english", words)
+        : {};
+    const games = [];
+    for (const { source, titleKey, ...game } of selection.games) {
+        const title = resolveTitle(titleKey);
+        if (!source) {
+            games.push({ ...game, title });
+            continue;
+        }
+        const pairs = formPairs(words, source, transformations);
+        if (pairs.length < 2) continue;
+        const modes = validModes(game.modes, pairs);
+        if (modes.length) games.push({ ...game, title, modes, pairs });
+    }
     return { games };
 }

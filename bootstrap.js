@@ -1,4 +1,6 @@
 import { readGamePack } from "./api/games/index.js";
+import { loadGameTitles } from "./api/games/titles.js";
+import { registerLibraryGameSource } from "./api/games/source.js";
 import { Configuration } from "./api/configuration.js";
 import { readAudioInventory } from "./api/audio/inventory.js";
 import { createAudioProvider } from "./api/audio/index.js";
@@ -201,6 +203,7 @@ export async function bootstrapModule(ctx) {
             path.join(ctx.moduleRoot, "data", "library"),
         );
         ctx.contributePublicCapability("study:language:en", LANGUAGE);
+        const gameTitles = loadGameTitles(ctx.moduleRoot);
         const gameContract = LANGUAGE.moduleId + ":gamePack";
         ctx.getCapability("system:contracts").define(gameContract, {
             version: 1,
@@ -210,8 +213,20 @@ export async function bootstrapModule(ctx) {
         });
         ctx.contributePublicCapability(
             gameContract,
-            await readGamePack(options.contentRoot),
+            await readGamePack(
+                options.contentRoot,
+                typeof library.resolvePracticeForms === "function"
+                    ? library.resolvePracticeForms.bind(library)
+                    : undefined,
+                gameTitles,
+            ),
         );
+        const removeGameSource = registerLibraryGameSource(
+            ctx,
+            library,
+            gameTitles,
+        );
+        if (removeGameSource) providerRemovers.push(removeGameSource);
         ctx.flow.extend(
             "bootstrap-platform",
             "register-flows",
