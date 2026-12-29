@@ -22,5 +22,4 @@ Die öffentliche Grammatiksammlung ergänzt die dritte Person Singular, Partizip
 
 - [d2b5d25](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/d2b5d2598e21f46876aa19f95702c9f25617899b)
 - [09e262d](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/09e262d44c3fd04eb58cccec4f6bd736e10161d2)
-- [9588f6d](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/9588f6d7431607467bdcec2218ca518a0d90ce71)
-- [4545769](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/45457695d7cd38c8e8b55356a48f310aff1ff0ce)
+- [ae3270b](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/ae3270bacdfab1341e194e27a9603340abbee820)
