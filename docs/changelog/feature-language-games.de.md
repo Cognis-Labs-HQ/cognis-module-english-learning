@@ -22,6 +22,10 @@ Die öffentliche Grammatiksammlung ergänzt die dritte Person Singular, Partizip
 
 Übe gemischte Wortformen ohne vorgegebene Grammatikregel, ergänze Wörter mithilfe übersetzter Wortbedeutungen und Sätze, oder schreibe einen vollständigen englischen Satz statt Wörter zu ordnen.
 
+## Den vollständigen berechtigten Übungsvorrat behalten
+
+Auch große persönliche und Kursbibliotheken behalten alle geeigneten eindeutigen Übungspaare. Die Anzahl der Runden einer Sitzung begrenzt nicht den verfügbaren Vorrat.
+
 ## Commits
 
 - [d2b5d25](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/d2b5d2598e21f46876aa19f95702c9f25617899b)

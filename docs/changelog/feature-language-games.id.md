@@ -22,6 +22,10 @@ Permainan tata bahasa publik sekarang menggunakan semua bentuk yang sesuai dari 
 
 Latih berbagai bentuk tanpa aturan tata bahasa yang ditentukan, lengkapi kosakata memakai terjemahan kata dan kalimat, atau ketik seluruh kalimat Inggris alih-alih menyusun kata.
 
+## Pertahankan seluruh kumpulan latihan yang dapat diakses
+
+Pustaka pribadi dan kelas yang besar tetap memiliki semua pasangan latihan berbeda yang layak. Jumlah putaran dalam satu sesi tidak membatasi kumpulan yang tersedia.
+
 ## Komit
 
 - [d2b5d25](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/d2b5d2598e21f46876aa19f95702c9f25617899b)

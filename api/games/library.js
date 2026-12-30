@@ -165,8 +165,8 @@ function focusedLocations(entries) {
     return [...locations.values()];
 }
 
-// Do not let a large personal corpus consume every playable slot before
-// another readable class's cards are considered.
+// Alternate readable locations when choosing one representative context per
+// answer so a large personal corpus does not always take precedence.
 function* interleave(collections) {
     let pending = collections.map((collection) =>
         collection[Symbol.iterator](),

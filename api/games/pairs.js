@@ -54,8 +54,6 @@ export function playablePairs(candidates) {
         if (usedAnswers.has(answer)) continue;
         usedAnswers.add(answer);
         pairs.push([prompt, answer]);
-        // Games' transport accepts at most 1000 pairs.
-        if (pairs.length === 1000) break;
     }
     return pairs;
 }

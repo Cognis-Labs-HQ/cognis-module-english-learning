@@ -461,7 +461,7 @@ test("dynamic provider next read follows edits and newly inaccessible content wi
     assert.equal(calls, 3);
 });
 
-test("large personal libraries do not crowd out readable classroom content", () => {
+test("large libraries retain all eligible personal, classroom and global pairs", () => {
     const fixture = practiceFixture();
     fixture.entries.find((entry) => entry.id === "send").scopeId = "class-a";
     fixture.entries.push({
@@ -477,14 +477,21 @@ test("large personal libraries do not crowd out readable classroom content", () 
     const games = gameMap(buildLibraryGames(fixture));
     const combined = games.get("library-past").pairs;
     const focused = games.get("library-past-mine").pairs;
+    assert.equal(combined.length, 1016);
+    assert.equal(focused.length, 1013);
+    assert.equal(new Map(combined).get("jump"), "jumped");
+    assert.equal(new Map(combined).get("go"), "went");
     for (const pairs of [combined, focused]) {
-        assert.equal(pairs.length, 1000);
+        assert.equal(new Map(pairs).get("synthetic-1009"), "completed-1009");
         assert.deepEqual(pairs.slice(0, 3), [
             ["repair", "repaired"],
             ["send", "sent"],
             ["deliver", "delivered"],
         ]);
-        assert.equal(new Set(pairs.map(([prompt]) => prompt)).size, 1000);
+        assert.equal(
+            new Set(pairs.map(([prompt]) => prompt)).size,
+            pairs.length,
+        );
     }
 });
 

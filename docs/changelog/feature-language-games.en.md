@@ -22,6 +22,10 @@ Public grammar games now use all eligible forms returned by Study, including suf
 
 Practise mixed forms without a predetermined grammar rule, fill in vocabulary using translated word and sentence context, or type a complete authored English sentence instead of arranging tiles.
 
+## Keep the complete authorized exercise pool
+
+Large personal and classroom libraries now retain every eligible distinct exercise pair. The number played in a session does not limit the available pool.
+
 ## Commits
 
 - [d2b5d25](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/d2b5d2598e21f46876aa19f95702c9f25617899b)
