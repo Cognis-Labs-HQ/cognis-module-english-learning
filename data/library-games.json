@@ -1,0 +1,383 @@
+{
+    "games": [
+        {
+            "id": "library-past",
+            "modes": ["choice", "recall", "tiles"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "type": "form",
+                "set": "english-verb",
+                "rules": ["past"]
+            },
+            "titleKey": "module.study.language.en.games.library.past.title",
+            "focusTitleKey": "module.study.language.en.games.library.past.focus.title"
+        },
+        {
+            "id": "library-past-context",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "grammar", "sentences"],
+            "source": {
+                "type": "context",
+                "set": "english-verb",
+                "rules": ["past"]
+            },
+            "titleKey": "module.study.language.en.games.library.past.context.title",
+            "focusTitleKey": "module.study.language.en.games.library.past.context.focus.title"
+        },
+        {
+            "id": "library-third-person",
+            "modes": ["choice", "recall", "tiles"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "type": "form",
+                "set": "english-verb",
+                "rules": ["third-person"]
+            },
+            "titleKey": "module.study.language.en.games.library.third.person.title",
+            "focusTitleKey": "module.study.language.en.games.library.third.person.focus.title"
+        },
+        {
+            "id": "library-third-person-context",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "grammar", "sentences"],
+            "source": {
+                "type": "context",
+                "set": "english-verb",
+                "rules": ["third-person"]
+            },
+            "titleKey": "module.study.language.en.games.library.third.person.context.title",
+            "focusTitleKey": "module.study.language.en.games.library.third.person.context.focus.title"
+        },
+        {
+            "id": "library-ing",
+            "modes": ["choice", "recall", "tiles"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "type": "form",
+                "set": "english-verb",
+                "rules": ["present-participle"]
+            },
+            "titleKey": "module.study.language.en.games.library.ing.title",
+            "focusTitleKey": "module.study.language.en.games.library.ing.focus.title"
+        },
+        {
+            "id": "library-ing-context",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "grammar", "sentences"],
+            "source": {
+                "type": "context",
+                "set": "english-verb",
+                "rules": ["present-participle"]
+            },
+            "titleKey": "module.study.language.en.games.library.ing.context.title",
+            "focusTitleKey": "module.study.language.en.games.library.ing.context.focus.title"
+        },
+        {
+            "id": "library-past-participle",
+            "modes": ["choice", "recall", "tiles"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "type": "form",
+                "set": "english-verb",
+                "rules": ["past-participle"]
+            },
+            "titleKey": "module.study.language.en.games.library.past.participle.title",
+            "focusTitleKey": "module.study.language.en.games.library.past.participle.focus.title"
+        },
+        {
+            "id": "library-plural",
+            "modes": ["choice", "recall", "tiles"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "type": "form",
+                "set": "english-noun",
+                "rules": ["plural"]
+            },
+            "titleKey": "module.study.language.en.games.library.plural.title",
+            "focusTitleKey": "module.study.language.en.games.library.plural.focus.title"
+        },
+        {
+            "id": "library-plural-context",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "grammar", "sentences"],
+            "source": {
+                "type": "context",
+                "set": "english-noun",
+                "rules": ["plural"]
+            },
+            "titleKey": "module.study.language.en.games.library.plural.context.title",
+            "focusTitleKey": "module.study.language.en.games.library.plural.context.focus.title"
+        },
+        {
+            "id": "library-comparative",
+            "modes": ["choice", "recall", "tiles"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "type": "form",
+                "set": "english-adjective",
+                "rules": ["comparative"]
+            },
+            "titleKey": "module.study.language.en.games.library.comparative.title",
+            "focusTitleKey": "module.study.language.en.games.library.comparative.focus.title"
+        },
+        {
+            "id": "library-comparative-context",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "grammar", "sentences"],
+            "source": {
+                "type": "context",
+                "set": "english-adjective",
+                "rules": ["comparative"]
+            },
+            "titleKey": "module.study.language.en.games.library.comparative.context.title",
+            "focusTitleKey": "module.study.language.en.games.library.comparative.context.focus.title"
+        },
+        {
+            "id": "library-superlative",
+            "modes": ["choice", "recall", "tiles"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "type": "form",
+                "set": "english-adjective",
+                "rules": ["superlative"]
+            },
+            "titleKey": "module.study.language.en.games.library.superlative.title",
+            "focusTitleKey": "module.study.language.en.games.library.superlative.focus.title"
+        },
+        {
+            "id": "library-superlative-context",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "grammar", "sentences"],
+            "source": {
+                "type": "context",
+                "set": "english-adjective",
+                "rules": ["superlative"]
+            },
+            "titleKey": "module.study.language.en.games.library.superlative.context.title",
+            "focusTitleKey": "module.study.language.en.games.library.superlative.context.focus.title"
+        },
+        {
+            "id": "library-adverb",
+            "modes": ["choice", "recall", "tiles"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "type": "form",
+                "set": "english-manner-adverb",
+                "rules": ["adverb"]
+            },
+            "titleKey": "module.study.language.en.games.library.adverb.title",
+            "focusTitleKey": "module.study.language.en.games.library.adverb.focus.title"
+        },
+        {
+            "id": "library-be-context",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "grammar", "sentences"],
+            "source": {
+                "type": "context",
+                "set": "english-copula",
+                "rules": ["am", "is", "are"]
+            },
+            "titleKey": "module.study.language.en.games.library.be.context.title",
+            "focusTitleKey": "module.study.language.en.games.library.be.context.focus.title"
+        },
+        {
+            "id": "library-be-past-context",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "grammar", "sentences"],
+            "source": {
+                "type": "context",
+                "set": "english-copula",
+                "rules": ["was", "were"]
+            },
+            "titleKey": "module.study.language.en.games.library.be.past.context.title",
+            "focusTitleKey": "module.study.language.en.games.library.be.past.context.focus.title"
+        },
+        {
+            "id": "library-ipa",
+            "modes": ["choice", "recall", "tiles"],
+            "tags": ["English", "pronunciation", "vocabulary"],
+            "source": {
+                "type": "pronunciation"
+            },
+            "titleKey": "module.study.language.en.games.library.ipa.title",
+            "focusTitleKey": "module.study.language.en.games.library.ipa.focus.title"
+        },
+        {
+            "id": "library-vocabulary-de",
+            "modes": ["choice", "recall", "match", "memory"],
+            "tags": ["English", "vocabulary", "meaning"],
+            "source": {
+                "type": "meaning",
+                "layer": "words",
+                "locale": "de",
+                "reverse": true
+            },
+            "titleKey": "module.study.language.en.games.library.vocabulary.de.title",
+            "focusTitleKey": "module.study.language.en.games.library.vocabulary.de.focus.title"
+        },
+        {
+            "id": "library-sentences-de",
+            "modes": ["choice", "match", "memory"],
+            "tags": ["English", "reading", "sentences"],
+            "source": {
+                "type": "meaning",
+                "layer": "sentences",
+                "locale": "de",
+                "reverse": false
+            },
+            "titleKey": "module.study.language.en.games.library.sentences.de.title",
+            "focusTitleKey": "module.study.language.en.games.library.sentences.de.focus.title"
+        },
+        {
+            "id": "library-vocabulary-id",
+            "modes": ["choice", "recall", "match", "memory"],
+            "tags": ["English", "vocabulary", "meaning"],
+            "source": {
+                "type": "meaning",
+                "layer": "words",
+                "locale": "id",
+                "reverse": true
+            },
+            "titleKey": "module.study.language.en.games.library.vocabulary.id.title",
+            "focusTitleKey": "module.study.language.en.games.library.vocabulary.id.focus.title"
+        },
+        {
+            "id": "library-sentences-id",
+            "modes": ["choice", "match", "memory"],
+            "tags": ["English", "reading", "sentences"],
+            "source": {
+                "type": "meaning",
+                "layer": "sentences",
+                "locale": "id",
+                "reverse": false
+            },
+            "titleKey": "module.study.language.en.games.library.sentences.id.title",
+            "focusTitleKey": "module.study.language.en.games.library.sentences.id.focus.title"
+        },
+        {
+            "id": "library-vocabulary-ja",
+            "modes": ["choice", "recall", "match", "memory"],
+            "tags": ["English", "vocabulary", "meaning"],
+            "source": {
+                "type": "meaning",
+                "layer": "words",
+                "locale": "ja",
+                "reverse": true
+            },
+            "titleKey": "module.study.language.en.games.library.vocabulary.ja.title",
+            "focusTitleKey": "module.study.language.en.games.library.vocabulary.ja.focus.title"
+        },
+        {
+            "id": "library-sentences-ja",
+            "modes": ["choice", "match", "memory"],
+            "tags": ["English", "reading", "sentences"],
+            "source": {
+                "type": "meaning",
+                "layer": "sentences",
+                "locale": "ja",
+                "reverse": false
+            },
+            "titleKey": "module.study.language.en.games.library.sentences.ja.title",
+            "focusTitleKey": "module.study.language.en.games.library.sentences.ja.focus.title"
+        },
+        {
+            "id": "library-english-definitions",
+            "modes": ["choice", "match"],
+            "tags": ["English", "vocabulary", "meaning"],
+            "source": {
+                "type": "meaning",
+                "layer": "words",
+                "locale": "en",
+                "reverse": true
+            },
+            "titleKey": "module.study.language.en.games.library.english.definitions.title",
+            "focusTitleKey": "module.study.language.en.games.library.english.definitions.focus.title"
+        },
+        {
+            "id": "library-sequence-de",
+            "modes": ["sequence", "recall"],
+            "tags": ["English", "sentences", "word order"],
+            "source": {
+                "type": "meaning",
+                "layer": "sentences",
+                "locale": "de",
+                "reverse": true,
+                "sequence": true
+            },
+            "titleKey": "module.study.language.en.games.library.sequence.de.title",
+            "focusTitleKey": "module.study.language.en.games.library.sequence.de.focus.title"
+        },
+        {
+            "id": "library-sequence-id",
+            "modes": ["sequence", "recall"],
+            "tags": ["English", "sentences", "word order"],
+            "source": {
+                "type": "meaning",
+                "layer": "sentences",
+                "locale": "id",
+                "reverse": true,
+                "sequence": true
+            },
+            "titleKey": "module.study.language.en.games.library.sequence.id.title",
+            "focusTitleKey": "module.study.language.en.games.library.sequence.id.focus.title"
+        },
+        {
+            "id": "library-sequence-ja",
+            "modes": ["sequence", "recall"],
+            "tags": ["English", "sentences", "word order"],
+            "source": {
+                "type": "meaning",
+                "layer": "sentences",
+                "locale": "ja",
+                "reverse": true,
+                "sequence": true
+            },
+            "titleKey": "module.study.language.en.games.library.sequence.ja.title",
+            "focusTitleKey": "module.study.language.en.games.library.sequence.ja.focus.title"
+        },
+        {
+            "id": "library-mixed-context",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "grammar", "sentences"],
+            "source": {
+                "type": "context",
+                "mixed": true
+            },
+            "titleKey": "module.study.language.en.games.library.mixed.context.title",
+            "focusTitleKey": "module.study.language.en.games.library.mixed.context.focus.title"
+        },
+        {
+            "id": "library-context-vocabulary-de",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "vocabulary", "sentences"],
+            "source": {
+                "type": "contextualVocabulary",
+                "locale": "de"
+            },
+            "titleKey": "module.study.language.en.games.library.context.vocabulary.de.title",
+            "focusTitleKey": "module.study.language.en.games.library.context.vocabulary.de.focus.title"
+        },
+        {
+            "id": "library-context-vocabulary-id",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "vocabulary", "sentences"],
+            "source": {
+                "type": "contextualVocabulary",
+                "locale": "id"
+            },
+            "titleKey": "module.study.language.en.games.library.context.vocabulary.id.title",
+            "focusTitleKey": "module.study.language.en.games.library.context.vocabulary.id.focus.title"
+        },
+        {
+            "id": "library-context-vocabulary-ja",
+            "modes": ["choice", "recall", "verdict"],
+            "tags": ["English", "vocabulary", "sentences"],
+            "source": {
+                "type": "contextualVocabulary",
+                "locale": "ja"
+            },
+            "titleKey": "module.study.language.en.games.library.context.vocabulary.ja.title",
+            "focusTitleKey": "module.study.language.en.games.library.context.vocabulary.ja.focus.title"
+        }
+    ]
+}

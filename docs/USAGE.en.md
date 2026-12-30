@@ -18,6 +18,12 @@ Use ? to replay the language guide after completion. The guide can open card det
 
 Administrators can optionally save a voice ID in this language module's Settings. It selects a voice only when the separate ElevenLabs service is configured; bundled recordings keep their original voices. Clear the override to use the voice specified by the English language pack for synthesized speech.
 
+With Games enabled, open /games and search for **Plural Puzzle**. Select Letter Workshop and play solo. For child, arrange the letters to spell children. Public grammar game packs use bundled Study content resolved by the installed Study transformation provider. With an older Study host that lacks this resolver, only Harbor Riddles is available from the public English pack.
+
+When the installed Study and Games versions support live Library games, search for **Simple Past In Sentences**, choose Typed recall or Multiple choice, and supply the requested form of the verb in parentheses. For **Build An English Sentence (Japanese Clue)**, choose Sentence Workshop and arrange the English words into the authored sentence matching the Japanese meaning. German and Indonesian clue decks are also available. Choose a **Personal And Class** deck to focus on your personal and readable class entries; it appears only with enough suitable cards. These live Library exercises are solo practice, not shared rooms or ranked competition.
+
+In **Mixed Grammar In Sentences**, determine the correct form from the sentence instead of practising a single predetermined rule. In **Complete The Word In Context (Japanese Clue)**, use the missing word’s translated meaning and the full sentence translation to complete the English gap. German and Indonesian versions are available too. For a greater challenge in a sentence-building deck, choose Typed recall and enter the whole authored English sentence, including punctuation and capitalization.
+
 ## Expected Results
 
 The selected layer displays provider content through the host Study interface. Available audio plays for its matching entry; unavailable optional synthesis does not prevent browsing.

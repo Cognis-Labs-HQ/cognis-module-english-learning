@@ -1,0 +1,97 @@
+{
+    "games": [
+        {
+            "id": "past-tense",
+            "modes": ["choice", "recall", "tiles", "orbit"],
+            "tags": ["English", "verbs"],
+            "source": {
+                "set": "english-verb",
+                "rule": "past"
+            },
+            "titleKey": "module.study.language.en.games.past.tense.title"
+        },
+        {
+            "id": "plural-puzzle",
+            "modes": ["match", "tiles", "verdict", "memory"],
+            "tags": ["English", "nouns"],
+            "source": {
+                "set": "english-noun",
+                "rule": "plural"
+            },
+            "titleKey": "module.study.language.en.games.plural.puzzle.title"
+        },
+        {
+            "id": "third-person-forms",
+            "modes": ["choice", "recall", "tiles", "verdict"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "set": "english-verb",
+                "rule": "third-person"
+            },
+            "titleKey": "module.study.language.en.games.third.person.forms.title"
+        },
+        {
+            "id": "ing-forms",
+            "modes": ["choice", "recall", "tiles", "verdict"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "set": "english-verb",
+                "rule": "present-participle"
+            },
+            "titleKey": "module.study.language.en.games.ing.forms.title"
+        },
+        {
+            "id": "past-participle-forms",
+            "modes": ["choice", "recall", "tiles", "verdict"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "set": "english-verb",
+                "rule": "past-participle"
+            },
+            "titleKey": "module.study.language.en.games.past.participle.forms.title"
+        },
+        {
+            "id": "comparative-forms",
+            "modes": ["choice", "recall", "tiles", "verdict"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "set": "english-adjective",
+                "rule": "comparative"
+            },
+            "titleKey": "module.study.language.en.games.comparative.forms.title"
+        },
+        {
+            "id": "superlative-forms",
+            "modes": ["choice", "recall", "tiles", "verdict"],
+            "tags": ["English", "grammar"],
+            "source": {
+                "set": "english-adjective",
+                "rule": "superlative"
+            },
+            "titleKey": "module.study.language.en.games.superlative.forms.title"
+        },
+        {
+            "id": "harbor-riddles",
+            "modes": ["mystery"],
+            "tags": ["English", "reading"],
+            "pairs": [
+                ["I light up the night sky without a single bulb.", "moon"],
+                [
+                    "My basket hangs below me as I float through the sky.",
+                    "balloon"
+                ],
+                [
+                    "My light warns sailors to stay away from the rocks.",
+                    "beacon"
+                ],
+                ["I have wings and a beak. I soar above the waves.", "gull"],
+                ["I cross the water when the wind fills my sails.", "boat"],
+                ["I breathe through gills and steer with my tail.", "fish"],
+                ["I bob on the waves to mark a spot in the water.", "buoy"],
+                ["Drop me to the seabed to keep a ship in place.", "anchor"],
+                ["I walk sideways and carry a pair of claws.", "crab"]
+            ],
+            "titleKey": "module.study.language.en.games.harbor.riddles.title"
+        }
+    ]
+}

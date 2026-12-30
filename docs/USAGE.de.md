@@ -18,6 +18,12 @@ Nach Abschluss lässt sich der Sprachführer über ? wiederholen. Er kann Detail
 
 Administratoren können in den Einstellungen dieses Sprachmoduls eine optionale Stimmen-ID speichern. Sie wirkt nur mit konfiguriertem ElevenLabs-Dienst; gebündelte Aufnahmen behalten ihre Originalstimmen. Entfernen Sie die benutzerdefinierte Stimmen-ID, damit die Sprachausgabe wieder die im englischen Sprachpaket festgelegte Stimme verwendet.
 
+Öffne bei aktivierten Spielen /games und suche nach **Pluralrätsel**. Wähle die Buchstabenwerkstatt und spiele allein. Lege zu child die Buchstaben von children. Öffentliche Grammatikspiele verwenden mitgelieferte Study-Inhalte über den installierten Transformationsanbieter. Fehlt dieser Auflöser bei einer älteren Study-Installation, sind nur die Hafenrätsel aus der öffentlichen englischen Spielsammlung verfügbar.
+
+Wenn die installierten Study- und Spiele-Versionen Live-Bibliotheksspiele unterstützen, suche nach **Einfache Vergangenheit im Satz**. Wähle Antwort eingeben oder Antwort auswählen und ergänze die geforderte Form des Verbs in Klammern. Bei **Englische Sätze bilden (deutscher Hinweis)** wähle Satzwerkstatt und ordne englische Wörter zum vorgegebenen Satz mit der deutschen Bedeutung. Es gibt auch indonesische und japanische Hinweise. Nutze **Meine & Kursinhalte**, um eigene und lesbare Kurskarten gezielt zu üben; diese Sammlungen erscheinen erst bei ausreichend geeigneten Karten. Die Live-Bibliotheksspiele sind Einzelübungen, keine geteilten Räume oder Ranglistenwettbewerbe.
+
+Bei **Gemischte Grammatik in Sätzen** erschließt du die richtige Form aus dem Satz, statt eine einzige vorgegebene Regel zu üben. Bei **Wörter im Kontext ergänzen (deutscher Hinweis)** helfen die übersetzte Wortbedeutung und der vollständige übersetzte Satz beim Ergänzen. Indonesische und japanische Varianten sind ebenfalls verfügbar. Wähle bei einem Satzbauspiel Antwort eingeben, um den vollständigen vorgegebenen englischen Satz mit Zeichensetzung und Groß- und Kleinschreibung zu schreiben.
+
 ## Erwartete Ergebnisse
 
 Die gewählte Schicht zeigt Paketinhalte über die Study-Oberfläche. Verfügbare Audiodaten gehören zum passenden Eintrag; fehlende optionale Synthese verhindert das Durchsuchen nicht.
