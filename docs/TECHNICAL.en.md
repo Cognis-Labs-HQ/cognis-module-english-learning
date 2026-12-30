@@ -14,6 +14,8 @@ If the Library provider exposes `readPracticeContent`, bootstrap also publishes 
 
 Mixed grammar uses authored transformed word references across rule families without selecting a single rule. Contextual vocabulary additionally accepts untransformed word references and requires both a linked word meaning and a linked sentence translation in the selected language. Transformed words always use the canonical resolved form. Sentence-building decks also support exact typed recall of the authored sentence.
 
+Games is an optional marketplace dependency, not an activation requirement. The language pack registers its Study providers and publishes its own game contracts independently of whether Games is installed or enabled. An enabled Games module can discover these contracts later without reloading the language pack.
+
 ## Configuration
 
 Optional `voiceId` selects generated speech without changing bundled recording provenance. Configuration uses the module-owned `module_study_language_en_config` table through `db:executor`, survives disable/restart and is cleared on uninstall. Library schema, content manifest, starter decks and reference inventories are declared under `data/`; deployed availability comes from those inventories, not hardcoded totals in this manual.

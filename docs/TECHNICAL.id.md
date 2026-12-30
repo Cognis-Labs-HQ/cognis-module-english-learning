@@ -14,6 +14,8 @@ Jika penyedia pustaka menyediakan `readPracticeContent`, modul juga menerbitkan 
 
 Tata bahasa campuran memakai rujukan kata yang telah ditransformasikan dari berbagai kelompok aturan, tanpa memilih satu aturan tunggal. Kosakata dalam konteks juga menerima rujukan kata tanpa transformasi dan memerlukan arti kata serta terjemahan kalimat tertaut dalam bahasa terpilih. Kata yang ditransformasikan selalu memakai bentuk kanonis hasil penyelesaian. Paket susunan kalimat juga mendukung pengetikan tepat terhadap kalimat yang terdaftar.
 
+Permainan adalah dependensi Marketplace opsional, bukan syarat aktivasi. Paket bahasa mendaftarkan penyedia Study dan menerbitkan kontrak permainannya secara independen dari pemasangan atau pengaktifan Permainan. Modul Permainan yang diaktifkan kemudian dapat menemukan kontrak tersebut tanpa memuat ulang paket bahasa.
+
 ## Konfigurasi
 
 `voiceId` opsional memilih suara yang dihasilkan tanpa mengubah asal rekaman bawaan. Konfigurasi disimpan melalui `db:executor` dalam tabel milik modul `module_study_language_en_config`, bertahan saat nonaktif/dimulai ulang, dan dibersihkan saat pencopotan. Skema Pustaka, manifes konten, dek awal, serta inventaris referensi berada di `data/`; ketersediaan berasal dari inventaris tersebut, bukan jumlah tetap dalam manual.

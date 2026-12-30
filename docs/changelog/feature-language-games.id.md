@@ -26,6 +26,10 @@ Latih berbagai bentuk tanpa aturan tata bahasa yang ditentukan, lengkapi kosakat
 
 Pustaka pribadi dan kelas yang besar tetap memiliki semua pasangan latihan berbeda yang layak. Jumlah putaran dalam satu sesi tidak membatasi kumpulan yang tersedia.
 
+## Tawarkan Permainan sebagai integrasi opsional
+
+Marketplace menawarkan Permainan saat paket bahasa diaktifkan. Konten Study, audio dan kamus tidak bergantung pada Permainan; modul yang diaktifkan kemudian dapat menemukan kontrak latihan yang diterbitkan.
+
 ## Komit
 
 - [d2b5d25](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/d2b5d2598e21f46876aa19f95702c9f25617899b)

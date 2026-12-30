@@ -26,6 +26,10 @@ Die öffentliche Grammatiksammlung ergänzt die dritte Person Singular, Partizip
 
 Auch große persönliche und Kursbibliotheken behalten alle geeigneten eindeutigen Übungspaare. Die Anzahl der Runden einer Sitzung begrenzt nicht den verfügbaren Vorrat.
 
+## Spiele als optionale Integration anbieten
+
+Der Marketplace bietet Spiele beim Aktivieren des Sprachpakets an. Study-Inhalte, Audio und Wörterbuch sind davon unabhängig; das später aktivierte Modul kann die veröffentlichten Übungsverträge finden.
+
 ## Commits
 
 - [d2b5d25](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/d2b5d2598e21f46876aa19f95702c9f25617899b)

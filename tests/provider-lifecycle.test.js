@@ -6,6 +6,7 @@ import { publicPracticeForms } from "../api/tests/game-context.js";
 
 test("enable-disable-enable releases every live language contribution while retaining imported data", async () => {
     let ingestions = 0;
+    let practiceReads = 0;
     const library = new Map();
     const audio = new Map();
     const capability = new Map();
@@ -37,6 +38,7 @@ test("enable-disable-enable releases every live language contribution while reta
                                 return register(audio, provider.id, provider);
                             },
                         };
+                    assert.equal(id, "study:library:provider");
                     return {
                         async ingestContentPack() {
                             ingestions++;
@@ -49,6 +51,7 @@ test("enable-disable-enable releases every live language contribution while reta
                             ? {
                                   resolvePracticeForms: publicPracticeForms,
                                   async readPracticeContent(actor, schema) {
+                                      practiceReads++;
                                       assert.deepEqual(actor, {
                                           accountId: "learner",
                                           role: "user",
@@ -96,6 +99,10 @@ test("enable-disable-enable releases every live language contribution while reta
                     };
                 },
             },
+            getCapability(id) {
+                if (id === "elevenlabs-tts:synthesis") return undefined;
+                assert.fail("Unexpected capability read: " + id);
+            },
             registerCapabilityProvider(definition) {
                 return register(uiProviders, definition.scriptUrl, definition);
             },
@@ -113,7 +120,10 @@ test("enable-disable-enable releases every live language contribution while reta
                 assert.deepEqual(options, { access: { minRole: "admin" } });
                 return register(routes, method + path, handler);
             };
+        assert.equal(capability.has("minigames:gamePack"), false);
+        const readsBeforeBootstrap = practiceReads;
         const dispose = await bootstrapModule(withConfiguration(base));
+        assert.equal(practiceReads, readsBeforeBootstrap);
         assert.equal(capability.has("study:language:en"), true);
         const gameContract = "study-language-en:gamePack";
         const definition = contracts.get(gameContract);
@@ -147,17 +157,32 @@ test("enable-disable-enable releases every live language contribution while reta
             assert.deepEqual(contracts.get(sourceName).members, {
                 read: "function",
             });
-            const { games } = await capability.get(sourceName).read({
-                accountId: "learner",
-                role: "user",
-            });
-            assert.deepEqual(
-                games.find((game) => game.id === "library-past-mine").pairs,
-                [
-                    ["jump", "jumped"],
-                    ["recolour", "recoloured"],
-                ],
-            );
+            const source = capability.get(sourceName);
+            const language = capability.get("study:language:en");
+            // The real language entrypoint already made its providers available.
+            // Simulate the optional consumer registering, withdrawing and
+            // registering its own capability without reloading the language.
+            for (let activation = 0; activation < 2; activation++) {
+                capability.set("minigames:gamePack", { games: [] });
+                assert.equal(capability.get(sourceName), source);
+                const { games } = await capability.get(sourceName).read({
+                    accountId: "learner",
+                    role: "user",
+                });
+                assert.deepEqual(
+                    games.find((game) => game.id === "library-past-mine").pairs,
+                    [
+                        ["jump", "jumped"],
+                        ["recolour", "recoloured"],
+                    ],
+                );
+                capability.delete("minigames:gamePack");
+                assert.equal(capability.get(sourceName), source);
+                assert.equal(capability.get("study:language:en"), language);
+                assert.equal(audio.size, 1);
+                assert.equal(ingestions, 2);
+            }
+            assert.equal(practiceReads, readsBeforeBootstrap + 2);
             assert.equal(
                 new Map(capability.get(gameContract).games[0].pairs).has(
                     "recolour",

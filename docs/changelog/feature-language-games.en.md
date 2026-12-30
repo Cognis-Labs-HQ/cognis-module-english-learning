@@ -26,6 +26,10 @@ Practise mixed forms without a predetermined grammar rule, fill in vocabulary us
 
 Large personal and classroom libraries now retain every eligible distinct exercise pair. The number played in a session does not limit the available pool.
 
+## Offer Games as an optional integration
+
+The marketplace offers Games when enabling the language pack. Study content, audio, and dictionary functionality do not depend on Games; its consumer can discover the published practice contracts when enabled.
+
 ## Commits
 
 - [d2b5d25](https://github.com/Cognis-Labs-HQ/cognis-module-english-learning/commit/d2b5d2598e21f46876aa19f95702c9f25617899b)

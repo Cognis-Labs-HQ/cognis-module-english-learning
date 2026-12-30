@@ -14,6 +14,8 @@ Wenn der Bibliotheksanbieter `readPracticeContent` bereitstellt, veröffentlicht
 
 Gemischte Grammatik verwendet verknüpfte transformierte Wörter aus verschiedenen Regelgruppen, ohne eine einzige Regel auszuwählen. Kontextwortschatz akzeptiert auch unveränderte Wortreferenzen und benötigt sowohl eine verknüpfte Wortbedeutung als auch eine Satzübersetzung in der gewählten Sprache. Transformierte Wörter verwenden stets die kanonisch aufgelöste Form. Satzbauspiele unterstützen auch die genaue Eingabe des vorgegebenen Satzes.
 
+Spiele ist eine optionale Marketplace-Abhängigkeit, keine Voraussetzung für die Aktivierung. Das Sprachpaket registriert seine Study-Anbieter und veröffentlicht seine eigenen Spielverträge unabhängig davon, ob Spiele installiert oder aktiviert ist. Ein später aktiviertes Spiele-Modul kann diese Verträge ohne erneutes Laden des Sprachpakets finden.
+
 ## Konfiguration
 
 Die optionale `voiceId` wählt erzeugte Sprache ohne Änderung der Herkunft gebündelter Aufnahmen. Einstellungen liegen über `db:executor` in der moduleigenen Tabelle `module_study_language_en_config`, überstehen Deaktivierung und Neustart und werden bei Deinstallation entfernt. Bibliotheksschema, Inhaltsmanifest, Startdecks und Referenzinventare liegen unter `data/`; diese Inventare bestimmen die Verfügbarkeit statt festgeschriebener Gesamtzahlen im Handbuch.
